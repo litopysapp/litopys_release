@@ -1,6 +1,6 @@
 {
   "latestVersion": "3.0.3",
-  "minVersion": "3.0.3",
+  "minVersion": "3.0.2",
   "downloadUrl": "https://github.com/litopysapp/litopys_release/releases/download/v3.0.3/Litopys%203.0.3%20Portable.exe",
   "message": "Доступне оновлення Litopys 3.0.3",
   "maxPostpone": 1000000,
